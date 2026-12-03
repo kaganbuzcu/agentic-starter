@@ -1,5 +1,7 @@
 # Agentic Development Başlangıç Rehberi
 
+[English](guide.md) · **Türkçe**
+
 Ekim 2026 sürümü. Rehber, bu reponun bir parçası olarak güncellenir.
 
 ## Bu rehber nasıl kullanılır
