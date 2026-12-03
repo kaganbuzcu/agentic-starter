@@ -66,3 +66,9 @@ ile gönder.
 
 Yeni bir örnek eklemek için `examples/README.md` dosyasındaki yönergeyi izle. Bir örneği repoya
 koymadan önce içinde müşteri adı, iç adres, ortam adı, kişi adı ya da sır olmadığından emin ol.
+
+## Lisans
+
+Bu repo [MIT lisansı](LICENSE) ile yayımlanır. Rehberi ve dosyaları kopyalayabilir, değiştirebilir
+ve kendi ekibinde ya da projende kullanabilirsin; tek koşul, lisans metnini kopyaların içinde
+tutmak.
